@@ -9,3 +9,5 @@
 To make a phrase italic in Markdown, you can surround words with an underscore (_ ). For example, _this_ word would become italic.
 
 For this **next lesson**, make the word "not" italic.`
+
+[![CodePath](https://i.imgur.com/XgxWfyF.png)](http://codepath.com)
